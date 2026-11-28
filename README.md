@@ -6,6 +6,8 @@ The module replaces the `/robots.txt` router shipped with `Magento_Robots` with 
 
 Product page: [kishansavaliya.com/magento-2-robots-seo.html](https://kishansavaliya.com/magento-2-robots-seo.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ![Admin walkthrough](docs/images/demo.gif)
 
 ## Features
