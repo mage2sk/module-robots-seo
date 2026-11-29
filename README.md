@@ -201,7 +201,7 @@ Keep `Panth_Core` if other Panth extensions are installed. The module ships no u
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-robots-seo.html](https://kishansavaliya.com/magento-2-robots-seo.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-robots-seo/issues](https://github.com/mage2sk/module-robots-seo/issues)
 
