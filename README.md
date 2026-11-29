@@ -205,6 +205,10 @@ Keep `Panth_Core` if other Panth extensions are installed. The module ships no u
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-robots-seo/issues](https://github.com/mage2sk/module-robots-seo/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## License
 
 Free and open source under the MIT License. See [LICENSE.txt](LICENSE.txt).
